@@ -1,0 +1,67 @@
+.tab-container {
+  width: 500px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 12px;
+  background: #111;
+  color: #fff;
+}
+
+.input-box {
+  margin-bottom: 15px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  margin-top: 5px;
+}
+
+.tabs {
+  display: flex;
+  margin-top: 20px;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 12px;
+  background: #222;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background: #ff8c4a;
+  font-weight: bold;
+}
+
+.content-box {
+  margin-top: 20px;
+}
+
+.btn-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.like-btn,
+.download-btn {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.like-btn {
+  background: #ff4f4f;
+  color: #fff;
+}
+
+.download-btn {
+  background: #4fa3ff;
+  color: #fff;
+}
